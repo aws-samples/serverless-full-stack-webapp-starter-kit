@@ -16,8 +16,8 @@
   },
   "dependencies": {
     "@aws-appsync/utils": "^2.1.1",
-    "@aws-sdk/client-cognito-identity-provider": "^3.1176.0",
-    "@cdklabs/deploy-time-build": "^0.1.17",
+    "@aws-sdk/client-cognito-identity-provider": "^3.1182.0",
+    "@cdklabs/deploy-time-build": "^0.1.18",
     "@repo/shared-types": "workspace:*",
     "aws-cdk-lib": "^2.278.0",
     "cdk-nag": "^2.38.2",
