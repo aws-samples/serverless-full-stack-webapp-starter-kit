@@ -12,11 +12,11 @@
     "check:ci": "pnpm run lint:ci && pnpm run format:ci"
   },
   "devDependencies": {
-    "@aws-sdk/client-translate": "^3.1186.0",
+    "@aws-sdk/client-translate": "^3.1190.0",
     "@repo/db": "workspace:*",
     "@repo/event-utils": "workspace:*",
     "@repo/shared-types": "workspace:*",
-    "@types/aws-lambda": "^8.10.164",
+    "@types/aws-lambda": "^8.10.165",
     "@types/node": "^26",
     "drizzle-orm": "^0.45",
     "typescript": "^5",
