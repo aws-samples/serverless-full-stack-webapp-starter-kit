@@ -16,10 +16,10 @@
   },
   "dependencies": {
     "@aws-appsync/utils": "^2.1.1",
-    "@aws-sdk/client-cognito-identity-provider": "^3.1195.0",
+    "@aws-sdk/client-cognito-identity-provider": "^3.1198.0",
     "@cdklabs/deploy-time-build": "^0.1.18",
     "@repo/shared-types": "workspace:*",
-    "aws-cdk-lib": "^2.279.0",
+    "aws-cdk-lib": "^2.280.0",
     "cdk-nag": "^2.38.2",
     "constructs": "^10.8.1",
     "source-map-support": "^0.5.21"
@@ -27,7 +27,7 @@
   "devDependencies": {
     "@types/aws-lambda": "^8.10.166",
     "@types/node": "^26",
-    "aws-cdk": "^2.1151.0",
+    "aws-cdk": "^2.1152.0",
     "esbuild": "^0.28.2",
     "ts-node": "^10.7.0",
     "typescript": "^5.9.2",
