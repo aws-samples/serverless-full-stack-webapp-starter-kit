@@ -258,8 +258,8 @@ importers:
   packages/event-utils:
     dependencies:
       '@aws-crypto/sha256-js':
-        specifier: ^5
-        version: 5.2.0
+        specifier: ^6
+        version: 6.0.1
       '@aws-sdk/credential-provider-node':
         specifier: ^3
         version: 3.973.3
@@ -370,8 +370,15 @@ packages:
     resolution: {integrity: sha512-FFQQyu7edu4ufvIZ+OadFpHHOt+eSTBaYaki44c+akjg7qZg9oOQeLlk77F6tSYqjDAFClrHJk9tMf0HdVyOvA==}
     engines: {node: '>=16.0.0'}
 
+  '@aws-crypto/sha256-js@6.0.1':
+    resolution: {integrity: sha512-mCuicv5ytI6EeyXFLFZLf0rkSrlT7LjU2iQKtFdzwcz9DCh1sfvItBLYWZN06kfwGbjyG3gZ7eAGZLilxZ/YTQ==}
+    engines: {node: '>=18.0.0'}
+
   '@aws-crypto/util@5.2.0':
     resolution: {integrity: sha512-4RkU9EsI6ZpBve5fseQlGNUWKMa1RLPQ1dnjnQoe07ldfIzcsGb5hC5W0Dm7u423KWzawlrpbjXBrXCEv9zazQ==}
+
+  '@aws-crypto/util@6.0.1':
+    resolution: {integrity: sha512-K9EMCgWbnoFW4bbM8E/QoQUYWB/yosMVfgKOY5EeRwpS7GVmtoZ4128hnRinYakHCWNUNrYrmnu2+VvNJl2UKA==}
 
   '@aws-sdk/client-cognito-identity-provider@3.1198.0':
     resolution: {integrity: sha512-GisddIVIbomevvkYQHW9dyhbaRjnxrjtx1QIcAy7tCIN4XFsVOqUGXdl7qtO+7vqDLVIDlyMiRwgbc9wApeH1g==}
@@ -477,9 +484,9 @@ packages:
     resolution: {integrity: sha512-EUkntpbgxb83nQvKxQ/2/nmc5XAtzIqwrM/Z9ooEmvAE9L+f83ZnLMqj/EehGvB8WpMBzTnyGKFeEZW8sjMz3A==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/types@3.973.6':
-    resolution: {integrity: sha512-Atfcy4E++beKtwJHiDln2Nby8W/mam64opFPTiHEqgsthqeydFS1pY+OUlN1ouNOmf8ArPU/6cDS65anOP3KQw==}
-    engines: {node: '>=20.0.0'}
+  '@aws-sdk/types@3.413.0':
+    resolution: {integrity: sha512-j1xib0f/TazIFc5ySIKOlT1ujntRbaoG4LJFeEezz4ji03/wSJMI8Vi4KjzpBp8J1tTu0oRDnsxRIGixsUBeYQ==}
+    engines: {node: '>=14.0.0'}
 
   '@aws-sdk/types@3.975.3':
     resolution: {integrity: sha512-5VCYVVtc7P0MBVX9JAPB314YecMNIgX0nHvyJkHEgJxRyD5E++5IJC/l+712+IVwvttf7gNkYV75bTomHi1EQw==}
@@ -2030,6 +2037,10 @@ packages:
     resolution: {integrity: sha512-rUeT12bxFnplYDe815GXbq/oixEGHfRFFtcTF3YdDi/JaENIM6aSYYLJydG83UNzLXeRI5K8abYd/8Sp/QM0kA==}
     engines: {node: '>=16.0.0'}
 
+  '@smithy/util-utf8@4.5.2':
+    resolution: {integrity: sha512-7wNWV7SugHpcMA7uzEawJNpE0GrasXM7a9E+1+Wm6NxVuDClESac/AKt+G7jMZNUz5vBLWqKlqVV7Sv7AtUr6Q==}
+    engines: {node: '>=18.0.0'}
+
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
 
@@ -3022,6 +3033,9 @@ packages:
       '@swc/wasm':
         optional: true
 
+  tslib@2.6.3:
+    resolution: {integrity: sha512-xNvxJEOUiWPGhUuUdQgAJPKOOJfGnIyKySOc09XkKsgdUV/3E2zvwZYdejjmRgPCgcym1juLH3226yA7sEFJKQ==}
+
   tslib@2.8.1:
     resolution: {integrity: sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==}
 
@@ -3278,14 +3292,26 @@ snapshots:
   '@aws-crypto/sha256-js@5.2.0':
     dependencies:
       '@aws-crypto/util': 5.2.0
-      '@aws-sdk/types': 3.973.6
-      tslib: 2.8.1
+      '@aws-sdk/types': 3.975.3
+      tslib: 2.9.1
+
+  '@aws-crypto/sha256-js@6.0.1':
+    dependencies:
+      '@aws-crypto/util': 6.0.1
+      '@aws-sdk/types': 3.413.0
+      tslib: 2.6.3
 
   '@aws-crypto/util@5.2.0':
     dependencies:
-      '@aws-sdk/types': 3.973.6
+      '@aws-sdk/types': 3.975.3
       '@smithy/util-utf8': 2.3.0
-      tslib: 2.8.1
+      tslib: 2.9.1
+
+  '@aws-crypto/util@6.0.1':
+    dependencies:
+      '@aws-sdk/types': 3.413.0
+      '@smithy/util-utf8': 4.5.2
+      tslib: 2.6.3
 
   '@aws-sdk/client-cognito-identity-provider@3.1198.0':
     dependencies:
@@ -3392,7 +3418,7 @@ snapshots:
       '@aws-sdk/nested-clients': 3.998.10
       '@aws-sdk/types': 3.975.3
       '@smithy/core': 3.44.0
-      '@smithy/types': 4.21.0
+      '@smithy/types': 4.22.0
       tslib: 2.9.1
 
   '@aws-sdk/credential-provider-env@3.972.92':
@@ -3435,7 +3461,7 @@ snapshots:
       '@aws-sdk/nested-clients': 3.998.10
       '@aws-sdk/types': 3.975.3
       '@smithy/core': 3.44.0
-      '@smithy/types': 4.21.0
+      '@smithy/types': 4.22.0
       tslib: 2.9.1
 
   '@aws-sdk/credential-provider-login@3.973.3':
@@ -3525,7 +3551,7 @@ snapshots:
       '@smithy/core': 3.44.0
       '@smithy/fetch-http-handler': 5.8.1
       '@smithy/node-http-handler': 4.14.2
-      '@smithy/types': 4.21.0
+      '@smithy/types': 4.22.0
       tslib: 2.9.1
 
   '@aws-sdk/nested-clients@3.998.11':
@@ -3543,7 +3569,7 @@ snapshots:
     dependencies:
       '@aws-sdk/types': 3.975.3
       '@smithy/signature-v4': 5.8.0
-      '@smithy/types': 4.21.0
+      '@smithy/types': 4.22.0
       tslib: 2.9.1
 
   '@aws-sdk/signature-v4-multi-region@3.996.54':
@@ -3562,10 +3588,10 @@ snapshots:
       '@smithy/types': 4.22.0
       tslib: 2.9.1
 
-  '@aws-sdk/types@3.973.6':
+  '@aws-sdk/types@3.413.0':
     dependencies:
-      '@smithy/types': 4.22.0
-      tslib: 2.8.1
+      '@smithy/types': 2.12.0
+      tslib: 2.9.1
 
   '@aws-sdk/types@3.975.3':
     dependencies:
@@ -4355,7 +4381,7 @@ snapshots:
   '@smithy/core@3.33.2':
     dependencies:
       '@smithy/types': 4.22.0
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   '@smithy/core@3.44.0':
     dependencies:
@@ -4376,7 +4402,7 @@ snapshots:
 
   '@smithy/is-array-buffer@2.2.0':
     dependencies:
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   '@smithy/is-array-buffer@3.0.0':
     dependencies:
@@ -4430,7 +4456,7 @@ snapshots:
   '@smithy/util-buffer-from@2.2.0':
     dependencies:
       '@smithy/is-array-buffer': 2.2.0
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   '@smithy/util-buffer-from@3.0.0':
     dependencies:
@@ -4449,11 +4475,16 @@ snapshots:
   '@smithy/util-utf8@2.3.0':
     dependencies:
       '@smithy/util-buffer-from': 2.2.0
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   '@smithy/util-utf8@3.0.0':
     dependencies:
       '@smithy/util-buffer-from': 3.0.0
+      tslib: 2.9.1
+
+  '@smithy/util-utf8@4.5.2':
+    dependencies:
+      '@smithy/core': 3.44.0
       tslib: 2.9.1
 
   '@standard-schema/spec@1.1.0': {}
@@ -5387,6 +5418,8 @@ snapshots:
       typescript: 5.9.3
       v8-compile-cache-lib: 3.0.1
       yn: 3.1.1
+
+  tslib@2.6.3: {}
 
   tslib@2.8.1: {}
 
